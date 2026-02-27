@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Global styles - minimal reset as MUI CssBaseline handles most */
+:root {
+  --primary-color: #5b50e5;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Poppins', sans-serif;
+}
+
+@theme {
+  --color-primary: #5b50e5;
+  --color-primary-dark: #4a41bd;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #C5A028;
+  --color-education-blue: #1a73e8;
+  --color-education-teal: #00bfa5;
+  --color-education-navy: #0d47a1;
+
+  --font-sans: Inter, sans-serif;
+  --font-display: Poppins, sans-serif;
+
+  --animate-fog: fog 20s linear infinite;
+
+  @keyframes fog {
+    0% {
+      transform: translateX(0);
+      opacity: 0;
+    }
+
+    50% {
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
